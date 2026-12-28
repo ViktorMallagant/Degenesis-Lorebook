@@ -1,0 +1,2605 @@
+{
+  "destinations": {
+    "protectorate-map.html": "The Judges’ territory in Borca, including Justitian and the settlements of the Black Lung.",
+    "lucatore-region-map.html": "The country around Lucatore, with routes to the city and its Anabaptist cloister.",
+    "northwest-franka-map.html": "Northwestern Franka and the approaches to the coastal city of Brest.",
+    "southern-franka-map.html": "Southern Franka, including Bayonne, Toulon, and the routes between them.",
+    "road-to-ignatz-map.html": "The route through the Ignatz area, linking Ferropol and New Ignatz.",
+    "justitian-map.html": "The Righteous Fist: the Judges’ city in the Black Lung, with surface, underground, and faction views.",
+    "bassham-map.html": "The Western Frontier: a fortified settlement with the Citadel, Chapel Hill, and Port Bassham.",
+    "cathedral-city-map.html": "The Invincible: the Anabaptist city built around the Cathedral of Rebus.",
+    "cavernis-map.html": "The Black Gorge: a mining settlement surrounding an immense strip mine.",
+    "exalt-map.html": "The Fallen Empire: the ruined Heliogrid, Scepter, and Superstructure of Exalt.",
+    "ferropol-map.html": "Exalt’s Forgotten Glory: broken industrial districts, smelters, and the Iron Towers.",
+    "ignatz-map.html": "The Remodeled Backwater: New Ignatz and the abandoned remnants of the old settlement.",
+    "liqua-map.html": "City of the Water Lords: reservoirs, thermal baths, and districts arranged around its waterworks.",
+    "lucatore-map.html": "A walled settlement near the Anabaptist cloister, surrounded by farms and the Eden Route.",
+    "mobilis-map.html": "The Powerhouse: energy works and a Terminal Core linked by rail and power lines.",
+    "nullpellia-map.html": "The Iron Kingdom: industrial halls and temple ruins divided by an orbiter impact swath.",
+    "siege-map.html": "The Southern Hellgate: a fortified garrison at the edge of the Red Expanse.",
+    "spital-map.html": "The Last Bastion: the Spitalians’ Corpus and the adjoining settlement of the Appendix.",
+    "brest-map.html": "The coastal city around the Penfeld, with Unir, L’Arc, Godasse, and Parel’s Island.",
+    "bayonne-map.html": "A coastal settlement reached by the Scorched Path, with a Scrap Terminal and Surge Tank.",
+    "toulon-map.html": "The harbor city of Cour Argent, Ferrallies, Terres Putain, Port Lagagne, and Saint Chenil.",
+    "cloister-map.html": "The fortified Anabaptist cloister above Lucatore, with living quarters and oil mills.",
+    "parels-island-map.html": "The industrial island in Brest, with workshops, a dry dock, and a central junkyard.",
+    "hamzas-palace-map.html": "The walled palace in Toulon’s Cour Argent, with gardens, temples, and the Core Hall."
+  },
+  "maps": {
+    "justitian": [
+      {
+        "code": "1",
+        "x": 2122,
+        "y": 543,
+        "label": "Judgement Hall",
+        "description": "The Judiciary's hall in Uptown, beside Judgement Alley.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "2",
+        "x": 2050,
+        "y": 641,
+        "label": "Judgement Alley",
+        "description": "The Uptown alley immediately southwest of Judgement Hall.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "3",
+        "x": 2044,
+        "y": 541,
+        "label": "Judge Barracks",
+        "description": "Barracks overlooking the approach to Uptown.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "4",
+        "x": 2191,
+        "y": 373,
+        "label": "The Central Cluster",
+        "description": "The Chroniclers' Cluster in northern Uptown.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "5",
+        "x": 2171,
+        "y": 673,
+        "label": "The Departments",
+        "description": "An Uptown complex on the southern side of the plateau.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "6",
+        "x": 2377,
+        "y": 318,
+        "label": "Radio Tower",
+        "description": "The radio tower at Uptown's northeastern edge.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "7",
+        "x": 1973,
+        "y": 698,
+        "label": "The Colossus",
+        "description": "The monumental landmark beside Uptown's southern approach.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "8",
+        "x": 1877,
+        "y": 683,
+        "label": "Aerial Railway",
+        "description": "The railway connection at the foot of Uptown.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "9",
+        "x": 1918,
+        "y": 632,
+        "label": "Calendar Square",
+        "description": "The open square beside the western approach to Uptown.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "10",
+        "x": 1889,
+        "y": 714,
+        "label": "The Forecourt",
+        "description": "The forecourt below Uptown and its walls.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "11",
+        "x": 1820,
+        "y": 708,
+        "label": "Central Exchange",
+        "description": "The exchange between the Stukov Quarter and Uptown.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "12",
+        "x": 1744,
+        "y": 530,
+        "label": "The House of Maps",
+        "description": "The map house in the eastern Stukov Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "13",
+        "x": 2277,
+        "y": 496,
+        "label": "Paper Factory",
+        "description": "The paper works within Uptown.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "14",
+        "x": 2672,
+        "y": 989,
+        "label": "Peoples' Scrapyard",
+        "description": "A scrapyard on Tech-Central's northern side.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "15",
+        "x": 2811,
+        "y": 1128,
+        "label": "The Manufactories",
+        "description": "The manufacturing complex in eastern Tech-Central.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "16",
+        "x": 2695,
+        "y": 1261,
+        "label": "Cartel Scrapyard",
+        "description": "The Cartel's scrapyard in southeastern Tech-Central.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "17",
+        "x": 2593,
+        "y": 1302,
+        "label": "The Grand Scrap Market",
+        "description": "The scrap market at Tech-Central's southern edge.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "18",
+        "x": 2574,
+        "y": 1128,
+        "label": "The Junkhill",
+        "description": "The junk landmark at the heart of Tech-Central.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "19",
+        "x": 2007,
+        "y": 1434,
+        "label": "The Bath House",
+        "description": "The bath house north of the Jehammedan Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "20",
+        "x": 1728,
+        "y": 1718,
+        "label": "The Tanneries",
+        "description": "The leatherworking area in the Jehammedan Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "21",
+        "x": 1518,
+        "y": 1605,
+        "label": "The Butcheries",
+        "description": "The butcheries on the western side of the Jehammedan Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "22",
+        "x": 940,
+        "y": 975,
+        "label": "Cross Square",
+        "description": "The square in the eastern Cross Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "23",
+        "x": 918,
+        "y": 1000,
+        "label": "Church of Saint Zamuel",
+        "description": "The church beside Cross Square.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "24",
+        "x": 1061,
+        "y": 1102,
+        "label": "Banding Hill",
+        "description": "The landmark east of the Cross Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "A",
+        "x": 1860,
+        "y": 424,
+        "label": "House Masek",
+        "description": "The Masek family house in the Stukov Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "B",
+        "x": 1679,
+        "y": 477,
+        "label": "House Wender",
+        "description": "The Wender family house in the Stukov Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "C",
+        "x": 1661,
+        "y": 853,
+        "label": "House Manteufel",
+        "description": "The Manteufel house in Steel Monolith.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "D",
+        "x": 2338,
+        "y": 602,
+        "label": "House Salvano",
+        "description": "The Salvano house in the Crack.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "E",
+        "x": 1387,
+        "y": 975,
+        "label": "House Jungbau",
+        "description": "The Jungbau house near the Guest Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "F",
+        "x": 1654,
+        "y": 636,
+        "label": "The Old Fortress",
+        "description": "The old fortified complex in the Stukov Quarter.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "G",
+        "x": 1069,
+        "y": 806,
+        "label": "The Flotsam",
+        "description": "A named site on the western side of the Harbor.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "H",
+        "x": 1049,
+        "y": 1032,
+        "label": "House of Saint Zamuel",
+        "description": "The house east of the Church of Saint Zamuel.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "I",
+        "x": 2038,
+        "y": 1093,
+        "label": "The Foster House",
+        "description": "The foster house in the Outskirts.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "J",
+        "x": 2944,
+        "y": 967,
+        "label": "The Estate of Bosch",
+        "description": "The estate at the eastern edge of Tech-Central.",
+        "views": [
+          "city",
+          "factions"
+        ]
+      },
+      {
+        "code": "A-2",
+        "x": 885,
+        "y": 590,
+        "label": "Tunnel exit A-2",
+        "description": "A mapped exit from the underground network beneath Fielding.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "A-3",
+        "x": 914,
+        "y": 1057,
+        "label": "Tunnel exit A-3",
+        "description": "A mapped exit beneath the Cross Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "B-1",
+        "x": 1361,
+        "y": 410,
+        "label": "Tunnel exit B-1",
+        "description": "A northern exit beneath the Stukov Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "B-2",
+        "x": 1053,
+        "y": 561,
+        "label": "Tunnel exit B-2",
+        "description": "A mapped exit beneath Eastside.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "B-2/2",
+        "x": 1328,
+        "y": 738,
+        "label": "Tunnel exit B-2/2",
+        "description": "A second exit from the Eastside tunnel branch.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "B-3",
+        "x": 1289,
+        "y": 894,
+        "label": "Tunnel exit B-3",
+        "description": "A mapped exit beneath Bottomlands.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-1",
+        "x": 1871,
+        "y": 390,
+        "label": "Tunnel exit C-1",
+        "description": "A northern exit beneath the Stukov Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-2",
+        "x": 1567,
+        "y": 469,
+        "label": "Tunnel exit C-2",
+        "description": "A mapped exit beneath the Stukov Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-2/2",
+        "x": 1685,
+        "y": 706,
+        "label": "Tunnel exit C-2/2",
+        "description": "An exit on the branch beneath Brennen.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-2/4",
+        "x": 1834,
+        "y": 757,
+        "label": "Tunnel exit C-2/4",
+        "description": "An exit east of the Brennen tunnel branch.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-3/2",
+        "x": 1661,
+        "y": 894,
+        "label": "Tunnel exit C-3/2",
+        "description": "An exit beneath Steel Monolith.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-3",
+        "x": 1575,
+        "y": 1130,
+        "label": "Tunnel exit C-3",
+        "description": "The exit beside the Paler-occupied war zone.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-4",
+        "x": 1597,
+        "y": 1353,
+        "label": "Tunnel exit C-4",
+        "description": "An exit beneath the northern Jehammedan Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "C-5",
+        "x": 1781,
+        "y": 1805,
+        "label": "Tunnel exit C-5",
+        "description": "An exit beneath the southern Jehammedan Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-1/2",
+        "x": 2111,
+        "y": 386,
+        "label": "Tunnel exit D-1/2",
+        "description": "An exit beneath northern Uptown.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-2",
+        "x": 2020,
+        "y": 537,
+        "label": "Tunnel exit D-2",
+        "description": "An exit near Uptown's western approach.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-2/2",
+        "x": 2162,
+        "y": 659,
+        "label": "Tunnel exit D-2/2",
+        "description": "An exit beneath southern Uptown.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-2/3",
+        "x": 2005,
+        "y": 700,
+        "label": "Tunnel exit D-2/3",
+        "description": "An exit near the southern approach to Uptown.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-2/5",
+        "x": 2060,
+        "y": 783,
+        "label": "Tunnel exit D-2/5",
+        "description": "An exit beneath the Cleft's northern side.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-3",
+        "x": 2211,
+        "y": 902,
+        "label": "Tunnel exit D-3",
+        "description": "An exit on the third underground highway.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-4",
+        "x": 2022,
+        "y": 1332,
+        "label": "Tunnel exit D-4",
+        "description": "An exit beneath the Outskirts.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "D-5",
+        "x": 2040,
+        "y": 1814,
+        "label": "Tunnel exit D-5",
+        "description": "An exit beneath the southeastern Jehammedan Quarter.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-1/2",
+        "x": 2481,
+        "y": 267,
+        "label": "Tunnel exit E-1/2",
+        "description": "An exit at the northeastern end of the Uptown network.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-2/3",
+        "x": 2315,
+        "y": 453,
+        "label": "Tunnel exit E-2/3",
+        "description": "An exit beneath eastern Uptown.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-2/4",
+        "x": 2456,
+        "y": 481,
+        "label": "Tunnel exit E-2/4",
+        "description": "An exit near Uptown's eastern wall.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-2/2",
+        "x": 2409,
+        "y": 659,
+        "label": "Tunnel exit E-2/2",
+        "description": "An exit beneath the Crack.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-3",
+        "x": 2489,
+        "y": 1034,
+        "label": "Tunnel exit E-3",
+        "description": "An exit beneath Tech-Central.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-4",
+        "x": 2293,
+        "y": 1353,
+        "label": "Tunnel exit E-4",
+        "description": "An exit beneath the southern Outskirts.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "E-4/2",
+        "x": 2542,
+        "y": 1524,
+        "label": "Tunnel exit E-4/2",
+        "description": "An exit south of Tech-Central.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "F-3/2",
+        "x": 2834,
+        "y": 1100,
+        "label": "Tunnel exit F-3/2",
+        "description": "An exit beneath eastern Tech-Central.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "F-3",
+        "x": 2768,
+        "y": 1138,
+        "label": "Tunnel exit F-3",
+        "description": "An exit beneath eastern Tech-Central.",
+        "views": [
+          "underground"
+        ]
+      },
+      {
+        "code": "F-4",
+        "x": 2860,
+        "y": 1518,
+        "label": "Tunnel exit F-4",
+        "description": "An exit on the southeastern underground branch.",
+        "views": [
+          "underground"
+        ]
+      }
+    ],
+    "bassham": [
+      {
+        "code": "1",
+        "x": 1707,
+        "y": 1797,
+        "label": "Customs Office",
+        "description": "The customs post at the southern Quarantine Zone."
+      },
+      {
+        "code": "2",
+        "x": 2338,
+        "y": 1455,
+        "label": "Bequested Chapel",
+        "description": "A chapel in the Sprawl."
+      },
+      {
+        "code": "3",
+        "x": 1304,
+        "y": 763,
+        "label": "Justice Square",
+        "description": "The square on the eastern side of Northing."
+      },
+      {
+        "code": "4",
+        "x": 967,
+        "y": 838,
+        "label": "The First Church",
+        "description": "The church among Northing's mausoleums."
+      },
+      {
+        "code": "5",
+        "x": 1587,
+        "y": 741,
+        "label": "The Incinerators",
+        "description": "The incinerator works beside the Furnace."
+      },
+      {
+        "code": "6",
+        "x": 2562,
+        "y": 812,
+        "label": "Food Terminals",
+        "description": "Food distribution facilities at Port Bassham."
+      },
+      {
+        "code": "6",
+        "x": 2442,
+        "y": 881,
+        "label": "Food Terminals",
+        "description": "A second food terminal serving Port Bassham."
+      },
+      {
+        "code": "6",
+        "x": 2324,
+        "y": 1271,
+        "label": "Food Terminals",
+        "description": "A food terminal on the Sprawl's western edge."
+      },
+      {
+        "code": "7",
+        "x": 2313,
+        "y": 887,
+        "label": "Spitalian Ambulances",
+        "description": "A medical post near Port Bassham."
+      },
+      {
+        "code": "7",
+        "x": 2069,
+        "y": 1018,
+        "label": "Spitalian Ambulances",
+        "description": "A medical post in New Bassham."
+      },
+      {
+        "code": "8",
+        "x": 2150,
+        "y": 2130,
+        "label": "Convicts Quarry",
+        "description": "The quarry outside Bassham's southern wall."
+      },
+      {
+        "code": "9",
+        "x": 1287,
+        "y": 871,
+        "label": "Boulevard of Heroes",
+        "description": "The boulevard between Northing and Chapel Hill."
+      },
+      {
+        "code": "10",
+        "x": 1446,
+        "y": 1024,
+        "label": "Three Cousins Distillery",
+        "description": "The distillery north of Equinox."
+      },
+      {
+        "code": "A",
+        "x": 1350,
+        "y": 1263,
+        "label": "The Pantheon",
+        "description": "The central sanctuary on Chapel Hill."
+      },
+      {
+        "code": "B",
+        "x": 1420,
+        "y": 1336,
+        "label": "The Archives",
+        "description": "The archives on Chapel Hill's southeastern side."
+      },
+      {
+        "code": "C",
+        "x": 1242,
+        "y": 1281,
+        "label": "Weapon Market",
+        "description": "The arms market on Chapel Hill's western side."
+      },
+      {
+        "code": "D",
+        "x": 1253,
+        "y": 1357,
+        "label": "Chapel of Saint Lemar",
+        "description": "The chapel on the southwestern side of Chapel Hill."
+      },
+      {
+        "code": "E",
+        "x": 1251,
+        "y": 1193,
+        "label": "Chapel of Saint Vincent",
+        "description": "The chapel northwest of the Pantheon."
+      },
+      {
+        "code": "F",
+        "x": 1373,
+        "y": 1061,
+        "label": "Chapel of Amos, the Baptist",
+        "description": "The chapel at Chapel Hill's northern approach."
+      }
+    ],
+    "cavernis": [
+      {
+        "code": "1",
+        "x": 643,
+        "y": 1130,
+        "label": "Cartel Offices",
+        "description": "The Cartel's offices beside Cliffside's upper markets."
+      },
+      {
+        "code": "2",
+        "x": 847,
+        "y": 1399,
+        "label": "Garrison of the Angband Family",
+        "description": "The family's fortified garrison south of Cliffside."
+      },
+      {
+        "code": "3",
+        "x": 2069,
+        "y": 1512,
+        "label": "Stronghold & Communication Relays",
+        "description": "The stronghold beside the communication relay site."
+      },
+      {
+        "code": "4",
+        "x": 1167,
+        "y": 571,
+        "label": "Boxing Arena",
+        "description": "The arena beside Justice Square."
+      },
+      {
+        "code": "5",
+        "x": 1306,
+        "y": 624,
+        "label": "The Gallows",
+        "description": "The execution site below the Planks."
+      },
+      {
+        "code": "6",
+        "x": 2442,
+        "y": 396,
+        "label": "The Runestone",
+        "description": "A named landmark in Fireside."
+      },
+      {
+        "code": "7",
+        "x": 1856,
+        "y": 887,
+        "label": "Aggregates",
+        "description": "The industrial site within the strip mine."
+      }
+    ],
+    "cathedral-city": [
+      {
+        "code": "1",
+        "x": 1273,
+        "y": 1169,
+        "label": "The Cathedral of Rebus",
+        "description": "The cathedral at the heart of the Root."
+      },
+      {
+        "code": "2",
+        "x": 930,
+        "y": 490,
+        "label": "The Eight Chapels",
+        "description": "One of the city's eight mapped chapels."
+      },
+      {
+        "code": "2",
+        "x": 1265,
+        "y": 514,
+        "label": "The Eight Chapels",
+        "description": "One of the city's eight mapped chapels."
+      },
+      {
+        "code": "2",
+        "x": 2160,
+        "y": 447,
+        "label": "The Eight Chapels",
+        "description": "The chapel in Old Cluster."
+      },
+      {
+        "code": "2",
+        "x": 1889,
+        "y": 822,
+        "label": "The Eight Chapels",
+        "description": "The chapel beside Old Belltower."
+      },
+      {
+        "code": "2",
+        "x": 602,
+        "y": 1322,
+        "label": "The Eight Chapels",
+        "description": "The chapel between the Apple and Serpent."
+      },
+      {
+        "code": "2",
+        "x": 783,
+        "y": 1408,
+        "label": "The Eight Chapels",
+        "description": "A chapel on the eastern side of the Serpent."
+      },
+      {
+        "code": "2",
+        "x": 924,
+        "y": 1381,
+        "label": "The Eight Chapels",
+        "description": "A chapel south of the Root."
+      },
+      {
+        "code": "2",
+        "x": 1520,
+        "y": 1846,
+        "label": "The Eight Chapels",
+        "description": "The chapel in Excelsior."
+      },
+      {
+        "code": "3",
+        "x": 1108,
+        "y": 1075,
+        "label": "The Octumvirate",
+        "description": "The complex on the western side of the Root."
+      },
+      {
+        "code": "4",
+        "x": 1306,
+        "y": 1128,
+        "label": "The Hall of Pneuma",
+        "description": "The hall beside the Cathedral of Rebus."
+      },
+      {
+        "code": "5",
+        "x": 1375,
+        "y": 1187,
+        "label": "The Emanatorium",
+        "description": "The complex beside the Grand Pool."
+      },
+      {
+        "code": "6",
+        "x": 1261,
+        "y": 1283,
+        "label": "The House of Emissaries",
+        "description": "The emissaries' house south of the cathedral."
+      },
+      {
+        "code": "7",
+        "x": 1210,
+        "y": 987,
+        "label": "The War Forge",
+        "description": "The forge in the Forge Block."
+      },
+      {
+        "code": "8",
+        "x": 1399,
+        "y": 955,
+        "label": "Central Water Pumps",
+        "description": "Pumps beside the elevated water reservoirs."
+      },
+      {
+        "code": "9",
+        "x": 942,
+        "y": 1477,
+        "label": "The Nursery",
+        "description": "The nursery in the eastern Serpent district."
+      },
+      {
+        "code": "10",
+        "x": 1230,
+        "y": 1807,
+        "label": "Battle Room",
+        "description": "The named hall near the Trader District."
+      },
+      {
+        "code": "11",
+        "x": 1406,
+        "y": 573,
+        "label": "The Main Distillery",
+        "description": "The distillery beside the botanical gardens."
+      },
+      {
+        "code": "12",
+        "x": 1436,
+        "y": 381,
+        "label": "The Elysian Oil Mills",
+        "description": "The mills at the city's northern end."
+      },
+      {
+        "code": "13",
+        "x": 532,
+        "y": 1856,
+        "label": "Walk of Shame",
+        "description": "The named route through the Trader District."
+      },
+      {
+        "code": "14",
+        "x": 1703,
+        "y": 1246,
+        "label": "Grain Hoists",
+        "description": "Hoisting equipment beside the grain silos."
+      },
+      {
+        "code": "14",
+        "x": 1752,
+        "y": 1385,
+        "label": "Grain Hoists",
+        "description": "Hoisting equipment along the central riverbed."
+      },
+      {
+        "code": "14",
+        "x": 1730,
+        "y": 1412,
+        "label": "Grain Hoists",
+        "description": "Another hoist beside the grain-handling works."
+      },
+      {
+        "code": "14",
+        "x": 1911,
+        "y": 1848,
+        "label": "Grain Hoists",
+        "description": "Hoisting equipment near the southern Grain Gate."
+      },
+      {
+        "code": "15",
+        "x": 2217,
+        "y": 820,
+        "label": "The Vivatorium",
+        "description": "The complex in Old Belltower."
+      },
+      {
+        "code": "16",
+        "x": 2438,
+        "y": 1287,
+        "label": "War Memorial",
+        "description": "The memorial on the eastern wall of the Clay."
+      },
+      {
+        "code": "17",
+        "x": 2379,
+        "y": 1295,
+        "label": "House of Trophies",
+        "description": "The trophy house beside the War Memorial."
+      }
+    ],
+    "ferropol": [
+      {
+        "code": "1",
+        "x": 2870,
+        "y": 1248,
+        "label": "Ruined Fortress",
+        "description": "The isolated fortress ruin on Ferropol's eastern edge."
+      },
+      {
+        "code": "2",
+        "x": 1787,
+        "y": 1085,
+        "label": "Eclipse's Alcove",
+        "description": "The named alcove beside the former deposits."
+      },
+      {
+        "code": "3",
+        "x": 2385,
+        "y": 520,
+        "label": "Former Spitalian Excavation Camp",
+        "description": "The abandoned excavation site near the Wupper Crater."
+      },
+      {
+        "code": "4",
+        "x": 1903,
+        "y": 804,
+        "label": "Large Smelter",
+        "description": "The smelting works in the Citadel of the Splinter Hawks."
+      },
+      {
+        "code": "5",
+        "x": 1389,
+        "y": 620,
+        "label": "The Foundry of the Steel Masters",
+        "description": "The Steel Masters' foundry at the Iron Towers."
+      },
+      {
+        "code": "6",
+        "x": 1552,
+        "y": 1801,
+        "label": "The Scorched Bunker",
+        "description": "The bunker in the southern broken fields."
+      }
+    ],
+    "liqua": [
+      {
+        "code": "1",
+        "x": 1724,
+        "y": 1314,
+        "label": "Public Thermal Baths",
+        "description": "Public baths within Concentris."
+      },
+      {
+        "code": "1",
+        "x": 1989,
+        "y": 1265,
+        "label": "Public Thermal Baths",
+        "description": "Public baths beside Sacritia."
+      },
+      {
+        "code": "1",
+        "x": 1844,
+        "y": 1597,
+        "label": "Public Thermal Baths",
+        "description": "Public baths in Caudica."
+      },
+      {
+        "code": "2",
+        "x": 1781,
+        "y": 1748,
+        "label": "The Arena",
+        "description": "The arena on Caudica's southern side."
+      },
+      {
+        "code": "3",
+        "x": 718,
+        "y": 2124,
+        "label": "Main Power Line",
+        "description": "The power connection beside the road to Mobilis."
+      },
+      {
+        "code": "4",
+        "x": 1322,
+        "y": 989,
+        "label": "The Aqueduct",
+        "description": "The water conduit between the Basilisk and Neo-Exalt."
+      },
+      {
+        "code": "5",
+        "x": 1589,
+        "y": 2173,
+        "label": "The Banned Alcove",
+        "description": "The alcove beside the blue radio towers."
+      },
+      {
+        "code": "6",
+        "x": 1689,
+        "y": 1669,
+        "label": "Magalis' Den",
+        "description": "The named den on Caudica's northern side."
+      },
+      {
+        "code": "7",
+        "x": 1006,
+        "y": 1265,
+        "label": "Pumping Station",
+        "description": "The pumping works beside the dam and reservoir."
+      },
+      {
+        "code": "8",
+        "x": 792,
+        "y": 1710,
+        "label": "External Market",
+        "description": "The market outside Liqua's western side."
+      },
+      {
+        "code": "A",
+        "x": 1487,
+        "y": 1669,
+        "label": "Home of Water Lord Cervex",
+        "description": "Cervex's residence in Caudica."
+      },
+      {
+        "code": "B",
+        "x": 1369,
+        "y": 1171,
+        "label": "Home of Water Lord Yuma",
+        "description": "Yuma's residence near Axial."
+      },
+      {
+        "code": "C",
+        "x": 1336,
+        "y": 751,
+        "label": "Villa of the Water Lord Ziphoo",
+        "description": "Ziphoo's villa beside Neo-Exalt."
+      },
+      {
+        "code": "D",
+        "x": 1922,
+        "y": 1275,
+        "label": "Home of Water Lord Orleanna",
+        "description": "Orleanna's residence beside Sacritia."
+      },
+      {
+        "code": "E",
+        "x": 1057,
+        "y": 1312,
+        "label": "Biron's Workshops",
+        "description": "The workshops near the reservoir."
+      }
+    ],
+    "mobilis": [
+      {
+        "code": "1",
+        "x": 1534,
+        "y": 1457,
+        "label": "Technodrome",
+        "description": "The central complex in the Terminal Core."
+      },
+      {
+        "code": "2",
+        "x": 1659,
+        "y": 1542,
+        "label": "Power Plants",
+        "description": "The generating facilities within the Terminal Core."
+      },
+      {
+        "code": "3",
+        "x": 1967,
+        "y": 1597,
+        "label": "Energy Modules",
+        "description": "The module stores in the Depot."
+      },
+      {
+        "code": "4",
+        "x": 2018,
+        "y": 1406,
+        "label": "Relay Station",
+        "description": "The relay facility on the eastern side of the core."
+      },
+      {
+        "code": "5",
+        "x": 1703,
+        "y": 481,
+        "label": "Main Power Line",
+        "description": "The power line along Mobilis' northern approach."
+      },
+      {
+        "code": "6",
+        "x": 1171,
+        "y": 1083,
+        "label": "Customs Control Area",
+        "description": "The customs checkpoint at the northwestern entrance."
+      },
+      {
+        "code": "7",
+        "x": 1104,
+        "y": 838,
+        "label": "The Rail Ramp",
+        "description": "The long rail approach into the city."
+      },
+      {
+        "code": "8",
+        "x": 1018,
+        "y": 512,
+        "label": "Miners Camp",
+        "description": "The camp beside the northern caverns."
+      },
+      {
+        "code": "9",
+        "x": 1799,
+        "y": 1197,
+        "label": "Central Exchange",
+        "description": "The exchange beside the Trader Hub."
+      },
+      {
+        "code": "10",
+        "x": 2689,
+        "y": 1665,
+        "label": "Crematorium",
+        "description": "The crematorium beyond Soot Bridge."
+      },
+      {
+        "code": "11",
+        "x": 1624,
+        "y": 1179,
+        "label": "Pipelines",
+        "description": "The pipeline connection on the eastern edge of the Flank."
+      }
+    ],
+    "nullpellia": [
+      {
+        "code": "1",
+        "x": 592,
+        "y": 475,
+        "label": "Cauldron City Exhausts",
+        "description": "An exhaust tower beside the Lake of Concrete."
+      },
+      {
+        "code": "1",
+        "x": 1328,
+        "y": 267,
+        "label": "Cauldron City Exhausts",
+        "description": "One of the northern exhaust towers."
+      },
+      {
+        "code": "1",
+        "x": 1530,
+        "y": 282,
+        "label": "Cauldron City Exhausts",
+        "description": "One of the northern exhaust towers."
+      },
+      {
+        "code": "1",
+        "x": 1410,
+        "y": 445,
+        "label": "Cauldron City Exhausts",
+        "description": "An exhaust tower north of the old city."
+      },
+      {
+        "code": "1",
+        "x": 2719,
+        "y": 557,
+        "label": "Cauldron City Exhausts",
+        "description": "The exhaust tower beside the Cockroach territory road."
+      },
+      {
+        "code": "1",
+        "x": 2568,
+        "y": 1510,
+        "label": "Cauldron City Exhausts",
+        "description": "The southeastern exhaust tower."
+      },
+      {
+        "code": "2",
+        "x": 1491,
+        "y": 798,
+        "label": "The Vowfire",
+        "description": "The named site at the western end of the Old Temple District."
+      },
+      {
+        "code": "3",
+        "x": 1836,
+        "y": 551,
+        "label": "Furnaces",
+        "description": "Furnaces beneath the Firewall."
+      },
+      {
+        "code": "4",
+        "x": 2081,
+        "y": 667,
+        "label": "Work Hall of the Mechanist",
+        "description": "The Mechanist's hall in the Old Temple District."
+      },
+      {
+        "code": "5",
+        "x": 1322,
+        "y": 700,
+        "label": "Temple of the New Dawn",
+        "description": "The temple west of the Old Temple District."
+      },
+      {
+        "code": "6",
+        "x": 1669,
+        "y": 698,
+        "label": "The Charred Halls",
+        "description": "The halls within the Old Temple District."
+      },
+      {
+        "code": "7",
+        "x": 1579,
+        "y": 722,
+        "label": "Divine Hand Ritual Hall",
+        "description": "The ritual hall in the western temple complex."
+      },
+      {
+        "code": "8",
+        "x": 2336,
+        "y": 871,
+        "label": "Destroyed Tajunar Palace",
+        "description": "The palace ruins beside the Plurality."
+      },
+      {
+        "code": "9",
+        "x": 1561,
+        "y": 1591,
+        "label": "Deep Well Pumps",
+        "description": "The pumping facility in the southern works."
+      },
+      {
+        "code": "10",
+        "x": 1587,
+        "y": 1491,
+        "label": "Pressure Boilers",
+        "description": "The boilers on the northern side of the southern works."
+      },
+      {
+        "code": "11",
+        "x": 1693,
+        "y": 1832,
+        "label": "Albreel's Warehouse",
+        "description": "The warehouse at the southern tip of the industrial complex."
+      }
+    ],
+    "siege": [
+      {
+        "code": "1",
+        "x": 551,
+        "y": 559,
+        "label": "The Cavalry Stables",
+        "description": "The stables on Siege's northwestern approach."
+      },
+      {
+        "code": "2",
+        "x": 910,
+        "y": 863,
+        "label": "Justice Square",
+        "description": "The square in Bolthammer."
+      },
+      {
+        "code": "3",
+        "x": 1014,
+        "y": 832,
+        "label": "Hellvetics Security Terminal",
+        "description": "The Hellvetic terminal near Justice Square."
+      },
+      {
+        "code": "4",
+        "x": 1069,
+        "y": 900,
+        "label": "Scrapper Radio Station",
+        "description": "The radio station on Bolthammer's eastern side."
+      },
+      {
+        "code": "5",
+        "x": 2313,
+        "y": 1714,
+        "label": "The Lookout",
+        "description": "The lookout at the end of Flank 2."
+      },
+      {
+        "code": "6",
+        "x": 1863,
+        "y": 1548,
+        "label": "The Lift",
+        "description": "The lift beside the Conflux and Chokepoint."
+      },
+      {
+        "code": "7",
+        "x": 1981,
+        "y": 1067,
+        "label": "Military Hospital",
+        "description": "The hospital beside the Preservist quarters."
+      },
+      {
+        "code": "8",
+        "x": 2727,
+        "y": 743,
+        "label": "Crematorium",
+        "description": "The crematorium beyond the eastern settlements."
+      }
+    ],
+    "spital": [
+      {
+        "code": "1",
+        "x": 1967,
+        "y": 765,
+        "label": "Decontamination Sluice",
+        "description": "The double-door decontamination entrance to the Corpus."
+      },
+      {
+        "code": "2",
+        "x": 1371,
+        "y": 1212,
+        "label": "Aqueduct",
+        "description": "The water conduit along the Equator."
+      },
+      {
+        "code": "3",
+        "x": 600,
+        "y": 492,
+        "label": "Emergency Incinerator",
+        "description": "The incinerator on the northern approach."
+      },
+      {
+        "code": "4",
+        "x": 694,
+        "y": 479,
+        "label": "Lepra Bunkers",
+        "description": "The bunkers near the northern approach."
+      },
+      {
+        "code": "5",
+        "x": 832,
+        "y": 398,
+        "label": "Contagion Block",
+        "description": "The separate northern contagion complex."
+      },
+      {
+        "code": "6",
+        "x": 1742,
+        "y": 1281,
+        "label": "Water Filtration Systems",
+        "description": "The filtration works beside the water tanks and silos."
+      },
+      {
+        "code": "7",
+        "x": 1763,
+        "y": 1524,
+        "label": "Delivery Gate",
+        "description": "The delivery entrance on the southwestern Corpus wall."
+      },
+      {
+        "code": "8",
+        "x": 1151,
+        "y": 743,
+        "label": "Visitors Canteen",
+        "description": "The canteen near the visitors market."
+      },
+      {
+        "code": "A",
+        "x": 1967,
+        "y": 1197,
+        "label": "The Spital",
+        "description": "The central medical complex within the Corpus."
+      },
+      {
+        "code": "B",
+        "x": 2109,
+        "y": 1116,
+        "label": "New Power Plant & Crematory",
+        "description": "Power and cremation facilities near the Core."
+      },
+      {
+        "code": "C",
+        "x": 2105,
+        "y": 685,
+        "label": "General Hospital North",
+        "description": "The northern hospital and emergency-care practice."
+      },
+      {
+        "code": "D",
+        "x": 2334,
+        "y": 1330,
+        "label": "Southern Clinic",
+        "description": "The clinic in the southern Corpus."
+      },
+      {
+        "code": "E",
+        "x": 2052,
+        "y": 828,
+        "label": "Barracks of the Recruits",
+        "description": "Recruit accommodation inside the Corpus."
+      },
+      {
+        "code": "F",
+        "x": 2101,
+        "y": 759,
+        "label": "Dr. Kassowitz' Central Registry",
+        "description": "The central registry in the northern Corpus."
+      },
+      {
+        "code": "G",
+        "x": 1893,
+        "y": 1493,
+        "label": "Greenhouses & Botanics",
+        "description": "The growing facilities in the southwestern Corpus."
+      },
+      {
+        "code": "H",
+        "x": 2593,
+        "y": 1361,
+        "label": "Restricted Area",
+        "description": "An area restricted to Preservists."
+      },
+      {
+        "code": "I",
+        "x": 2544,
+        "y": 1391,
+        "label": "Newcrest Stables",
+        "description": "The stables inside the southeastern Corpus wall."
+      },
+      {
+        "code": "J",
+        "x": 2199,
+        "y": 696,
+        "label": "The Wards & Live Specimen Holdings",
+        "description": "The specimen and ward complex in the northern Corpus."
+      },
+      {
+        "code": "K",
+        "x": 1954,
+        "y": 1338,
+        "label": "Dr. Holtz' Tract for Epigenetics",
+        "description": "The epigenetics tract on the western side of the Core."
+      }
+    ],
+    "ignatz": [
+      {
+        "code": "1",
+        "x": 2627,
+        "y": 1120,
+        "label": "Courthouse",
+        "description": "The courthouse on New Ignatz's northeastern side."
+      },
+      {
+        "code": "2",
+        "x": 2724,
+        "y": 1248,
+        "label": "Barracks and Jurymen Offices",
+        "description": "The barracks and judicial offices beside Market Square."
+      },
+      {
+        "code": "3",
+        "x": 2585,
+        "y": 1279,
+        "label": "The Morgue",
+        "description": "The morgue west of the barracks."
+      },
+      {
+        "code": "4",
+        "x": 2313,
+        "y": 1387,
+        "label": "Town Hall",
+        "description": "The town hall beside the main road."
+      },
+      {
+        "code": "5",
+        "x": 884,
+        "y": 1270,
+        "label": "The Tombstone",
+        "description": "The isolated landmark west of New Ignatz."
+      },
+      {
+        "code": "6",
+        "x": 785,
+        "y": 794,
+        "label": "Hunting Lodge and Old Tower",
+        "description": "The lodge and tower below the abandoned settlement."
+      },
+      {
+        "code": "7",
+        "x": 1488,
+        "y": 2134,
+        "label": "Offsite Prison Camp",
+        "description": "The prison camp outside the town, near the Severinus track."
+      }
+    ],
+    "lucatore": [
+      {
+        "code": "1",
+        "x": 545,
+        "y": 1391,
+        "label": "The Commission House",
+        "description": "The house beside Lucatore's western gate."
+      },
+      {
+        "code": "2",
+        "x": 806,
+        "y": 1401,
+        "label": "The Exchange",
+        "description": "The exchange near the Cold Stores."
+      },
+      {
+        "code": "3",
+        "x": 869,
+        "y": 1316,
+        "label": "The Peat Cutters",
+        "description": "The named location on the western side of town."
+      },
+      {
+        "code": "4",
+        "x": 1259,
+        "y": 1422,
+        "label": "The Alms House",
+        "description": "The alms house near the southern wall."
+      },
+      {
+        "code": "5",
+        "x": 1469,
+        "y": 1267,
+        "label": "The Bleeding Ram",
+        "description": "The named establishment southeast of Market Square."
+      },
+      {
+        "code": "6",
+        "x": 1361,
+        "y": 1142,
+        "label": "The Market Square",
+        "description": "The open market at the center of town."
+      },
+      {
+        "code": "7",
+        "x": 1720,
+        "y": 957,
+        "label": "The People's Plaza",
+        "description": "The plaza near the northern gate and caravan stables."
+      },
+      {
+        "code": "8",
+        "x": 1836,
+        "y": 1279,
+        "label": "The Distillery",
+        "description": "The distillery beside the Watertowers."
+      },
+      {
+        "code": "9",
+        "x": 1914,
+        "y": 404,
+        "label": "Abacus' House",
+        "description": "The house along the route to the cemetery."
+      },
+      {
+        "code": "10",
+        "x": 649,
+        "y": 908,
+        "label": "Custus' Forge",
+        "description": "The forge outside the western wall."
+      },
+      {
+        "code": "11",
+        "x": 963,
+        "y": 2069,
+        "label": "The Hunting House",
+        "description": "The isolated house south of Lucatore."
+      },
+      {
+        "code": "A",
+        "x": 1344,
+        "y": 1059,
+        "label": "House Benesato",
+        "description": "The Benesato family house beside Market Square."
+      },
+      {
+        "code": "B",
+        "x": 1040,
+        "y": 1018,
+        "label": "House Danesci",
+        "description": "The Danesci family house among the clan houses."
+      },
+      {
+        "code": "C",
+        "x": 2030,
+        "y": 1108,
+        "label": "Ambrio Chapel",
+        "description": "The chapel beside the eastern wall."
+      },
+      {
+        "code": "D",
+        "x": 196,
+        "y": 1475,
+        "label": "Visconti Chapel",
+        "description": "The chapel on the western Eden Route."
+      }
+    ],
+    "cloister": [
+      {
+        "code": "1",
+        "x": 945,
+        "y": 2250,
+        "label": "The West Gate",
+        "description": "The fortified western entrance to the cloister."
+      },
+      {
+        "code": "2",
+        "x": 1120,
+        "y": 1610,
+        "label": "The Vestibule",
+        "description": "The entrance passage inside the gate."
+      },
+      {
+        "code": "3",
+        "x": 1353,
+        "y": 1432,
+        "label": "The Armory",
+        "description": "The cloister's weapons store."
+      },
+      {
+        "code": "4",
+        "x": 1087,
+        "y": 1277,
+        "label": "The Chapel",
+        "description": "The chapel beside the upper entrance."
+      },
+      {
+        "code": "5",
+        "x": 1136,
+        "y": 1124,
+        "label": "The Battlements",
+        "description": "The defensive terraces around the upper courtyard."
+      },
+      {
+        "code": "6",
+        "x": 818,
+        "y": 1022,
+        "label": "The Refectory",
+        "description": "The communal dining hall on the western side."
+      },
+      {
+        "code": "7",
+        "x": 1069,
+        "y": 447,
+        "label": "The Tower",
+        "description": "The tall tower above the cloister buildings."
+      },
+      {
+        "code": "8",
+        "x": 1295,
+        "y": 936,
+        "label": "The Arcades",
+        "description": "The covered arcade along the upper courtyard."
+      },
+      {
+        "code": "9",
+        "x": 1832,
+        "y": 1459,
+        "label": "The Storage",
+        "description": "The storage rooms in the eastern wing."
+      },
+      {
+        "code": "10",
+        "x": 1689,
+        "y": 1850,
+        "label": "The Boiler Room",
+        "description": "The heating machinery beneath the eastern wing."
+      },
+      {
+        "code": "11",
+        "x": 1632,
+        "y": 2364,
+        "label": "The Oil Mills",
+        "description": "The oil-processing works below the cloister."
+      },
+      {
+        "code": "12",
+        "x": 1652,
+        "y": 2662,
+        "label": "The Old Tunnel",
+        "description": "The tunnel running beneath the lower works."
+      },
+      {
+        "code": "A",
+        "x": 741,
+        "y": 720,
+        "label": "Lucio's Chambers",
+        "description": "Lucio's rooms in the upper western wing."
+      },
+      {
+        "code": "B",
+        "x": 1320,
+        "y": 761,
+        "label": "Neva's Chambers",
+        "description": "Neva's rooms in the upper eastern wing."
+      },
+      {
+        "code": "C",
+        "x": 1985,
+        "y": 1905,
+        "label": "Abacus' Chambers",
+        "description": "Abacus' rooms beside the lower eastern stair."
+      }
+    ],
+    "bayonne": [
+      {
+        "code": "1",
+        "x": 1675,
+        "y": 2738,
+        "label": "Scorched Path",
+        "description": "The southern route leading toward Bayonne."
+      },
+      {
+        "code": "2",
+        "x": 1903,
+        "y": 2166,
+        "label": "Palisade",
+        "description": "The defensive barrier across Bayonne's southern approach."
+      },
+      {
+        "code": "3",
+        "x": 998,
+        "y": 1705,
+        "label": "Port Débris",
+        "description": "The harbor area between the settlement's waterfronts."
+      },
+      {
+        "code": "4",
+        "x": 1581,
+        "y": 1465,
+        "label": "The Breaker Box",
+        "description": "The named complex in the center of the settlement."
+      },
+      {
+        "code": "5",
+        "x": 1544,
+        "y": 1336,
+        "label": "Scrap Terminal",
+        "description": "The scrap-handling site north of the Breaker Box."
+      },
+      {
+        "code": "6",
+        "x": 1461,
+        "y": 1944,
+        "label": "The Swamp Thrush",
+        "description": "The named establishment near the southern waterfront."
+      },
+      {
+        "code": "7",
+        "x": 765,
+        "y": 991,
+        "label": "The Surge Tank",
+        "description": "The large complex on Bayonne's northwestern peninsula."
+      }
+    ],
+    "brest": [
+      {
+        "code": "1",
+        "x": 1483,
+        "y": 871,
+        "label": "Brotherhood Square",
+        "description": "The central square in Unir."
+      },
+      {
+        "code": "2",
+        "x": 1422,
+        "y": 957,
+        "label": "Saint Vicarrent",
+        "description": "The named site just southwest of Brotherhood Square."
+      },
+      {
+        "code": "3",
+        "x": 1234,
+        "y": 1132,
+        "label": "The Whale Shrine",
+        "description": "The shrine on the southern side of Unir."
+      },
+      {
+        "code": "4",
+        "x": 1093,
+        "y": 710,
+        "label": "Balsam House",
+        "description": "The house on Unir's northwestern side."
+      },
+      {
+        "code": "5",
+        "x": 1067,
+        "y": 457,
+        "label": "The Field of Victors",
+        "description": "The field beyond Unir's northern edge."
+      },
+      {
+        "code": "6",
+        "x": 1536,
+        "y": 1534,
+        "label": "The Flask",
+        "description": "A named establishment in L'Arc."
+      },
+      {
+        "code": "7",
+        "x": 1575,
+        "y": 1628,
+        "label": "The Tusk",
+        "description": "A named establishment near L'Arc's waterfront."
+      },
+      {
+        "code": "8",
+        "x": 1695,
+        "y": 1420,
+        "label": "The Empty Jug",
+        "description": "A named establishment in northern L'Arc."
+      },
+      {
+        "code": "9",
+        "x": 1316,
+        "y": 1646,
+        "label": "The West Wind",
+        "description": "A named establishment at L'Arc's western end."
+      },
+      {
+        "code": "10",
+        "x": 1952,
+        "y": 1612,
+        "label": "The Furriers",
+        "description": "The fur-working site beside the harbor."
+      },
+      {
+        "code": "11",
+        "x": 1909,
+        "y": 1259,
+        "label": "The Compound",
+        "description": "The fortified complex on Unir's southeastern edge."
+      },
+      {
+        "code": "12",
+        "x": 1791,
+        "y": 1575,
+        "label": "Dance Hall",
+        "description": "The hall near L'Arc's eastern waterfront."
+      },
+      {
+        "code": "13",
+        "x": 2764,
+        "y": 2056,
+        "label": "Miller's Lane",
+        "description": "A keyed location in Godasse; this edition lists it in the legend without a separate numbered pin."
+      },
+      {
+        "code": "14",
+        "x": 1004,
+        "y": 1744,
+        "label": "Oppolus' Castle",
+        "description": "The castle overlooking the harbor from Godasse."
+      },
+      {
+        "code": "15",
+        "x": 794,
+        "y": 2007,
+        "label": "The Fish Market",
+        "description": "The market beside Godasse's southern docks."
+      },
+      {
+        "code": "16",
+        "x": 716,
+        "y": 1916,
+        "label": "Whale Oil Refinery",
+        "description": "The whale-oil works on the southern side of Godasse."
+      },
+      {
+        "code": "17",
+        "x": 481,
+        "y": 2195,
+        "label": "Flood Chapel",
+        "description": "The chapel on the southern coastal road."
+      },
+      {
+        "code": "18",
+        "x": 636,
+        "y": 694,
+        "label": "Parel's Island",
+        "description": "The industrial island in the Penfeld; open its detailed map from the city.",
+        "href": "parels-island-map.html"
+      },
+      {
+        "code": "19",
+        "x": 106,
+        "y": 918,
+        "label": "The Charcoal Kilns",
+        "description": "The charcoal works outside the western city."
+      }
+    ],
+    "parels-island": [
+      {
+        "code": "1",
+        "x": 2336,
+        "y": 457,
+        "label": "The Warehouse",
+        "description": "The large storage building at the back of the island."
+      },
+      {
+        "code": "2",
+        "x": 2793,
+        "y": 987,
+        "label": "Dry Dock",
+        "description": "The enclosed dock on the island's eastern side."
+      },
+      {
+        "code": "3",
+        "x": 2407,
+        "y": 1085,
+        "label": "The Bridge",
+        "description": "The bridge across the inner channel."
+      },
+      {
+        "code": "4",
+        "x": 1432,
+        "y": 457,
+        "label": "Workshops",
+        "description": "The workshop buildings on the northern shore."
+      },
+      {
+        "code": "5",
+        "x": 2485,
+        "y": 1614,
+        "label": "Pier",
+        "description": "The loading pier outside the main island enclosure."
+      },
+      {
+        "code": "6",
+        "x": 1536,
+        "y": 1185,
+        "label": "The Junkyard",
+        "description": "The open salvage yard in the island's center."
+      },
+      {
+        "code": "7",
+        "x": 1883,
+        "y": 1055,
+        "label": "Tool Sheds",
+        "description": "Small equipment sheds along the eastern yard."
+      },
+      {
+        "code": "8",
+        "x": 1136,
+        "y": 1020,
+        "label": "Switch House",
+        "description": "The control building beside the central yard."
+      },
+      {
+        "code": "9",
+        "x": 924,
+        "y": 1185,
+        "label": "Observation Tower",
+        "description": "The tower overlooking the western side of the yard."
+      },
+      {
+        "code": "10",
+        "x": 1189,
+        "y": 787,
+        "label": "Machine Hall",
+        "description": "The machinery hall beside the inner channel."
+      },
+      {
+        "code": "11",
+        "x": 714,
+        "y": 822,
+        "label": "Transformer Station",
+        "description": "The electrical station on the western side of the island."
+      }
+    ],
+    "hamzas-palace": [
+      {
+        "code": "1",
+        "x": 2411,
+        "y": 1389,
+        "label": "The Outer Wall",
+        "description": "The palace's outer defensive enclosure."
+      },
+      {
+        "code": "2",
+        "x": 785,
+        "y": 947,
+        "label": "The Inner Wall",
+        "description": "The inner wall enclosing the central palace."
+      },
+      {
+        "code": "3",
+        "x": 1165,
+        "y": 853,
+        "label": "The Atrium",
+        "description": "The open courtyard before the Core Hall."
+      },
+      {
+        "code": "4",
+        "x": 2234,
+        "y": 853,
+        "label": "The Gardens",
+        "description": "The landscaped grounds within the palace walls."
+      },
+      {
+        "code": "5",
+        "x": 1022,
+        "y": 616,
+        "label": "The Core Hall",
+        "description": "The principal hall of the palace."
+      },
+      {
+        "code": "6",
+        "x": 1536,
+        "y": 1044,
+        "label": "Guardhouse",
+        "description": "The guard post at the front of the inner enclosure."
+      },
+      {
+        "code": "7",
+        "x": 1357,
+        "y": 228,
+        "label": "Overwatch Platform",
+        "description": "The high platform overlooking the palace grounds."
+      },
+      {
+        "code": "8",
+        "x": 1516,
+        "y": 751,
+        "label": "Guesthouse",
+        "description": "The guest accommodation beside the Core Hall."
+      },
+      {
+        "code": "9",
+        "x": 741,
+        "y": 608,
+        "label": "Greenhouses",
+        "description": "The growing houses in the northwestern gardens."
+      },
+      {
+        "code": "10",
+        "x": 1860,
+        "y": 665,
+        "label": "Temple of the Ancestors",
+        "description": "The domed temple in the palace gardens."
+      },
+      {
+        "code": "11",
+        "x": 2399,
+        "y": 657,
+        "label": "Sun Path",
+        "description": "The elevated garden path near the eastern wall."
+      },
+      {
+        "code": "12",
+        "x": 1832,
+        "y": 1065,
+        "label": "The Shrine of Anubis",
+        "description": "The small domed shrine beside the lower gardens."
+      }
+    ],
+    "toulon": [
+      {
+        "code": "1",
+        "x": 1353,
+        "y": 357,
+        "label": "Hamza's Palace",
+        "description": "The palace at the center of Cour Argent; a detailed map is available.",
+        "href": "hamzas-palace-map.html"
+      },
+      {
+        "code": "2",
+        "x": 1557,
+        "y": 261,
+        "label": "The University of Toulon",
+        "description": "The university on Cour Argent's northern side."
+      },
+      {
+        "code": "3",
+        "x": 1559,
+        "y": 371,
+        "label": "The Neolibyan Consulate",
+        "description": "The consulate beside the Grand Pier."
+      },
+      {
+        "code": "4",
+        "x": 1661,
+        "y": 298,
+        "label": "Chamber of Commerce",
+        "description": "The commercial institution at the Grand Pier."
+      },
+      {
+        "code": "5",
+        "x": 1261,
+        "y": 577,
+        "label": "Warehouses",
+        "description": "Storage buildings on Cour Argent's western waterfront."
+      },
+      {
+        "code": "6",
+        "x": 1093,
+        "y": 475,
+        "label": "The Barracks",
+        "description": "The barracks west of the Silver Axis."
+      },
+      {
+        "code": "7",
+        "x": 1573,
+        "y": 541,
+        "label": "L'Orage",
+        "description": "The named site beside the northern port."
+      },
+      {
+        "code": "8",
+        "x": 1479,
+        "y": 575,
+        "label": "The Customs Offices",
+        "description": "The customs post at the northern port."
+      },
+      {
+        "code": "9",
+        "x": 1422,
+        "y": 526,
+        "label": "The Refinery",
+        "description": "The refinery near the Silver Axis."
+      },
+      {
+        "code": "10",
+        "x": 1726,
+        "y": 524,
+        "label": "Petro Towers",
+        "description": "The towers on the eastern side of the northern port."
+      },
+      {
+        "code": "11",
+        "x": 2183,
+        "y": 443,
+        "label": "Battering Forges",
+        "description": "The forges in northern Ferrallies."
+      },
+      {
+        "code": "12",
+        "x": 2118,
+        "y": 469,
+        "label": "The Great Hall",
+        "description": "The hall in northern Ferrallies."
+      },
+      {
+        "code": "13",
+        "x": 2279,
+        "y": 488,
+        "label": "Appraisal Parlors",
+        "description": "The appraisal premises in Ferrallies."
+      },
+      {
+        "code": "14",
+        "x": 2071,
+        "y": 414,
+        "label": "Abandoned Alcoves",
+        "description": "The alcoves on Ferrallies' northern edge."
+      },
+      {
+        "code": "15",
+        "x": 2028,
+        "y": 545,
+        "label": "Freight Gondola",
+        "description": "The freight connection on Ferrallies' western side."
+      },
+      {
+        "code": "16",
+        "x": 2195,
+        "y": 547,
+        "label": "The Smelter",
+        "description": "The smelting works in Ferrallies."
+      },
+      {
+        "code": "17",
+        "x": 2217,
+        "y": 639,
+        "label": "The Burster",
+        "description": "The named site in southern Ferrallies."
+      },
+      {
+        "code": "18",
+        "x": 2381,
+        "y": 537,
+        "label": "The Module",
+        "description": "The named complex on Ferrallies' eastern side."
+      },
+      {
+        "code": "19",
+        "x": 698,
+        "y": 1044,
+        "label": "Le Cirque",
+        "description": "The named site on the southern side of Terres Putain."
+      },
+      {
+        "code": "20",
+        "x": 757,
+        "y": 559,
+        "label": "Camp Resistance",
+        "description": "The Resistance camp in northern Terres Putain."
+      },
+      {
+        "code": "21",
+        "x": 814,
+        "y": 696,
+        "label": "Houses of Shame",
+        "description": "The named buildings in central Terres Putain."
+      },
+      {
+        "code": "22",
+        "x": 673,
+        "y": 665,
+        "label": "Le Bouge",
+        "description": "The named establishment west of the district's main road."
+      },
+      {
+        "code": "23",
+        "x": 794,
+        "y": 867,
+        "label": "La Zonné",
+        "description": "The named site beside the district's southern inlet."
+      },
+      {
+        "code": "24",
+        "x": 979,
+        "y": 751,
+        "label": "La Moule",
+        "description": "The named establishment on the eastern waterfront."
+      },
+      {
+        "code": "25",
+        "x": 555,
+        "y": 849,
+        "label": "Arms Distilleries",
+        "description": "The arms-production site on the western edge of Terres Putain."
+      },
+      {
+        "code": "26",
+        "x": 857,
+        "y": 414,
+        "label": "The Slaughterhouse",
+        "description": "The slaughterhouse near the northern approach."
+      },
+      {
+        "code": "27",
+        "x": 1344,
+        "y": 965,
+        "label": "The Fish Market",
+        "description": "The market on Port Lagagne's northern waterfront."
+      },
+      {
+        "code": "28",
+        "x": 1336,
+        "y": 1108,
+        "label": "Fortress Toulon",
+        "description": "The fortified complex in northeastern Port Lagagne."
+      },
+      {
+        "code": "29",
+        "x": 1098,
+        "y": 1373,
+        "label": "The Groceries",
+        "description": "The provisions market in central Port Lagagne."
+      },
+      {
+        "code": "30",
+        "x": 1436,
+        "y": 1108,
+        "label": "Pearl Catch",
+        "description": "The named site east of Fortress Toulon."
+      },
+      {
+        "code": "31",
+        "x": 1057,
+        "y": 1695,
+        "label": "The Red Sextry",
+        "description": "The named establishment at Port Lagagne's southern end."
+      },
+      {
+        "code": "32",
+        "x": 1077,
+        "y": 1161,
+        "label": "The Gold Smithy",
+        "description": "The goldworking premises in northern Port Lagagne."
+      },
+      {
+        "code": "33",
+        "x": 792,
+        "y": 1395,
+        "label": "Oyster Bay",
+        "description": "The western bay beside Port Lagagne."
+      },
+      {
+        "code": "34",
+        "x": 1707,
+        "y": 1756,
+        "label": "Sacre Amiel",
+        "description": "The named complex on Saint Chenil's northern side."
+      },
+      {
+        "code": "35",
+        "x": 2181,
+        "y": 1987,
+        "label": "The Orphanage",
+        "description": "The orphanage in eastern Saint Chenil."
+      },
+      {
+        "code": "36",
+        "x": 2005,
+        "y": 1846,
+        "label": "The Great Tannery",
+        "description": "The leatherworking complex in northern Saint Chenil."
+      },
+      {
+        "code": "37",
+        "x": 2389,
+        "y": 1840,
+        "label": "The Barrage",
+        "description": "The barrage at the eastern end of Saint Chenil."
+      },
+      {
+        "code": "38",
+        "x": 1907,
+        "y": 2138,
+        "label": "The Old Cemetery",
+        "description": "The cemetery on Saint Chenil's southern edge."
+      }
+    ],
+    "exalt": [
+      {
+        "code": "1",
+        "x": 2314,
+        "y": 1345,
+        "label": "The Spires",
+        "description": "The spires within Exalt's ruined Superstructure."
+      },
+      {
+        "code": "2",
+        "x": 2465,
+        "y": 727,
+        "label": "The Well of Fortune",
+        "description": "The named site overlooking Imperial Plaza."
+      },
+      {
+        "code": "3",
+        "x": 2488,
+        "y": 960,
+        "label": "The Palace",
+        "description": "The palace ruins north of the Scepter."
+      },
+      {
+        "code": "4",
+        "x": 2511,
+        "y": 239,
+        "label": "Astrolabium",
+        "description": "The observatory site beside the Stellarium."
+      },
+      {
+        "code": "5",
+        "x": 2308,
+        "y": 576,
+        "label": "Vigil Fortress",
+        "description": "The fortress between the Heliogrid and Inner Terrace."
+      },
+      {
+        "code": "6",
+        "x": 3166,
+        "y": 892,
+        "label": "The Solidifier",
+        "description": "The named installation in the western Profundium."
+      },
+      {
+        "code": "7",
+        "x": 3377,
+        "y": 921,
+        "label": "The Segregator",
+        "description": "The named installation in the Profundium."
+      },
+      {
+        "code": "8",
+        "x": 2374,
+        "y": 1206,
+        "label": "Temple of the Creator",
+        "description": "The temple in the central Superstructure."
+      },
+      {
+        "code": "9",
+        "x": 2719,
+        "y": 522,
+        "label": "Axis Mundi",
+        "description": "The named site on the southern edge of the Heliogrid."
+      },
+      {
+        "code": "10",
+        "x": 2562,
+        "y": 1274,
+        "label": "The Calibrator",
+        "description": "The installation within the Scepter."
+      },
+      {
+        "code": "11",
+        "x": 2357,
+        "y": 735,
+        "label": "Halls of Triumph",
+        "description": "The halls beside Imperial Plaza."
+      }
+    ]
+  }
+}

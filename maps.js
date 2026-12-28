@@ -1,6 +1,10 @@
 (() => {
   let disposeMap;
   let pending = false;
+  // One atlas index is shared by normal navigation and fullscreen transitions.
+  const locationsReady = fetch('map-locations.json?v=20261228-1')
+    .then(response => { if (!response.ok) throw new Error('Location index unavailable'); return response.json(); })
+    .catch(() => null);
   async function transition(url, push = true) {
     if(pending)return;
     pending=true;
@@ -78,6 +82,68 @@
   const tileLayer = document.querySelector('#map-tiles');
   const levels = divisions.map(div => ({width:Math.ceil(mapWidth/div),height:Math.ceil(mapHeight/div)}));
   const activeTiles = new Map();
+  const hotspots = [];
+  const tooltip = document.createElement('div');
+  tooltip.className = 'map-tooltip'; tooltip.id = 'map-location-tooltip';
+  tooltip.setAttribute('role', 'tooltip'); tooltip.hidden = true;
+  viewport.append(tooltip);
+  let tooltipAnchor = null;
+  function hideTooltip() {
+    tooltip.hidden = true;
+    tooltipAnchor?.removeAttribute('aria-describedby');
+    tooltipAnchor = null;
+  }
+  function positionTooltip() {
+    if (!tooltipAnchor || tooltip.hidden) return;
+    const bounds = viewport.getBoundingClientRect(), anchor = tooltipAnchor.getBoundingClientRect();
+    const width = tooltip.offsetWidth, height = tooltip.offsetHeight, pad = 8;
+    const center = anchor.left - bounds.left + anchor.width / 2;
+    let top = anchor.bottom - bounds.top + 10;
+    if (top + height > viewport.clientHeight - pad) top = anchor.top - bounds.top - height - 10;
+    tooltip.style.left = `${clamp(center - width / 2, pad, Math.max(pad, viewport.clientWidth - width - pad))}px`;
+    tooltip.style.top = `${clamp(top, pad, Math.max(pad, viewport.clientHeight - height - pad))}px`;
+  }
+  function showTooltip(anchor) {
+    if (anchor.hidden || viewport.classList.contains('dragging')) return;
+    tooltipAnchor?.removeAttribute('aria-describedby');
+    tooltipAnchor = anchor; tooltip.replaceChildren();
+    const title = document.createElement('strong'); title.textContent = anchor.dataset.locationTitle;
+    const description = document.createElement('p'); description.textContent = anchor.dataset.description;
+    tooltip.append(title, description);
+    if (anchor.tagName === 'A') {
+      const hint = document.createElement('small'); hint.textContent = 'Click to Zoom In · Touch: tap again to open'; tooltip.append(hint);
+    }
+    tooltip.hidden = false; anchor.setAttribute('aria-describedby', tooltip.id); positionTooltip();
+  }
+  function makeHotspot(location, description, point = false) {
+    const target = document.createElement(point && !location.href ? 'button' : 'a');
+    target.className = point ? 'map-hotspot map-location' : 'map-hotspot map-region';
+    if (target.tagName === 'BUTTON') target.type = 'button'; else target.href = location.href;
+    const title = point ? `${location.code} · ${location.label}` : location.label;
+    target.dataset.locationTitle = title; target.dataset.description = description;
+    target.setAttribute('aria-label', point ? title : `Open ${location.label} map`);
+    const size = 34;
+    Object.assign(target.style, {left:`${point ? location.x-size/2 : location.x}px`, top:`${point ? location.y-size/2 : location.y}px`, width:`${point ? size : location.width}px`, height:`${point ? size : location.height}px`});
+    target.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch' && !pointers.size) showTooltip(target); });
+    target.addEventListener('pointerleave', () => { if (document.activeElement !== target && tooltipAnchor === target) hideTooltip(); });
+    target.addEventListener('focus', () => {
+      const cx = point ? location.x : location.x + location.width/2;
+      const cy = point ? location.y : location.y + location.height/2;
+      if (cx*scale+x < 20 || cx*scale+x > viewport.clientWidth-20 || cy*scale+y < 20 || cy*scale+y > viewport.clientHeight-20) {
+        x=viewport.clientWidth/2-cx*scale; y=viewport.clientHeight/2-cy*scale; paint();
+      }
+      showTooltip(target);
+    });
+    target.addEventListener('blur', () => { if (tooltipAnchor === target) hideTooltip(); });
+    if (target.tagName === 'BUTTON') target.addEventListener('click', () => showTooltip(target));
+    target.dataset.views = (location.views || []).join(' ');
+    hotspots.push(target); document.querySelector('#map-regions').append(target);
+    return target;
+  }
+  function updateHotspotViews() {
+    hideTooltip();
+    hotspots.forEach(target => { target.hidden = !!target.dataset.views && !target.dataset.views.split(' ').includes(mapView); });
+  }
   function renderTiles() {
     if (!ready) return;
     const desired = scale * Math.min(window.devicePixelRatio || 1, 2);
@@ -124,9 +190,7 @@
     constrain();
     layer.style.transform = `translate(${x}px, ${y}px) scale(${scale})`;
     renderTiles();
-    document.querySelectorAll(".map-region").forEach(link => {
-      link.querySelector("span").style.transform = `translate(-50%, 0) scale(${1/scale})`;
-    });
+    positionTooltip();
     zoomText.textContent = `${Math.round(scale * 100)}%`;
     zoomIn.disabled = !ready || scale >= maximum;
     zoomOut.disabled = !ready || scale <= minimum;
@@ -153,6 +217,7 @@
   }
   viewport.addEventListener('wheel', event => {
     event.preventDefault();
+    hideTooltip();
     const p = local(event);
     const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1);
     zoom(scale * Math.exp(-clamp(delta, -200, 200) * .002), p.x, p.y);
@@ -164,15 +229,17 @@
     event.preventDefault();
     viewport.focus({preventScroll:true});
     suppressClick = false; dragOrigin = local(event);
-    pressedRegion = event.target.closest('.map-region');
+    pressedRegion = event.target.closest('.map-hotspot');
+    if (!pressedRegion) hideTooltip();
     // Capture on the region link so a stationary click still activates it.
-    (event.target.closest('.map-region') || viewport).setPointerCapture(event.pointerId);
+    (pressedRegion || viewport).setPointerCapture(event.pointerId);
     pointers.set(event.pointerId, local(event));
+    if (pointers.size > 1) { suppressClick = true; hideTooltip(); }
     viewport.classList.add('dragging');
   });
   viewport.addEventListener('pointermove', event => {
     if (!pointers.has(event.pointerId)) return;
-    if (dragOrigin && Math.hypot(local(event).x-dragOrigin.x,local(event).y-dragOrigin.y)>6) suppressClick = true;
+    if (dragOrigin && Math.hypot(local(event).x-dragOrigin.x,local(event).y-dragOrigin.y)>6) { suppressClick = true; hideTooltip(); }
     const before = [...pointers.values()];
     const old = pointers.get(event.pointerId), next = local(event);
     pointers.set(event.pointerId, next);
@@ -190,11 +257,15 @@
     pointers.delete(event.pointerId);
     if(!pointers.size)viewport.classList.remove('dragging');
     if(event.type === 'pointerup' && pressedRegion && !suppressClick) {
-      const link=pressedRegion;pressedRegion=null;link.click();
+      const link=pressedRegion;pressedRegion=null;
+      if (event.pointerType === 'touch' && link.tagName === 'A' && tooltipAnchor !== link) showTooltip(link);
+      else link.click();
     } else pressedRegion=null;
   }
   ['pointerup','pointercancel','lostpointercapture'].forEach(type => viewport.addEventListener(type,release));
-  viewport.addEventListener('click',event=>{if(suppressClick && event.detail!==0){event.preventDefault();event.stopPropagation();}},true);
+  // Pointer activation is handled on release; ignore the duplicate native click.
+  viewport.addEventListener('click',event=>{if(event.detail!==0){event.preventDefault();event.stopPropagation();}},true);
+  viewport.addEventListener('keydown', event => { if (event.key === 'Escape') { hideTooltip(); event.stopPropagation(); } });
   viewport.addEventListener('keydown', event => {
     if (event.target !== viewport) return;
     const actions = {'+':()=>zoom(scale*1.3),'=':()=>zoom(scale*1.3),'-':()=>zoom(scale/1.3),'0':fit,ArrowLeft:()=>{x+=60;paint();},ArrowRight:()=>{x-=60;paint();},ArrowUp:()=>{y+=60;paint();},ArrowDown:()=>{y-=60;paint();}};
@@ -233,15 +304,20 @@
   const fullscreenOpen=document.fullscreenElement===panel || panel.classList.contains('map-expanded');
   fullscreen.textContent=fullscreenOpen?'Exit fullscreen':'Fullscreen';
   fullscreen.setAttribute('aria-pressed',String(fullscreenOpen));
-  regions.forEach(region=>{
-    const link=document.createElement('a');link.className='map-region';link.href=region.href;link.setAttribute('aria-label',`Open ${region.label} map`);
-    const label=document.createElement('span');const name=document.createElement('strong');name.textContent=region.label;
-    const hint=document.createElement('small');hint.textContent='Click to Zoom In';label.append(name,hint);link.append(label);
-    Object.assign(link.style,{left:`${region.x}px`,top:`${region.y}px`,width:`${region.width}px`,height:`${region.height}px`});
-    document.querySelector('#map-regions').append(link);
+  regions.forEach(region => makeHotspot(region, region.description || `Explore the detailed ${region.label} map.`));
+  locationsReady.then(index => {
+    if (lifetime.signal.aborted) return;
+    if (!index) {
+      const note = document.createElement('p'); note.className = 'map-navigation-error'; note.setAttribute('role','status');
+      note.textContent = 'Location notes could not load. Reload to try again.'; panel.append(note); return;
+    }
+    regions.forEach((region,i) => { hotspots[i].dataset.description = region.description || index.destinations[region.href] || hotspots[i].dataset.description; });
+    (index.maps[mapId] || []).forEach(point => makeHotspot(point, point.description, true));
+    updateHotspotViews();
   });
   document.querySelectorAll('[data-map-view]').forEach(button=>button.addEventListener('click',()=>{
     mapView=button.dataset.mapView;
+    updateHotspotViews();
     tilePath=`assets/maps/justitian-${mapView === 'underground' ? 'underground' : 'city'}`;
     activeTiles.forEach(tile=>tile.remove());activeTiles.clear();
     image.src=`${tilePath}/preview.webp`;
@@ -271,7 +347,7 @@
   }
   window.addEventListener('pagehide',saveView,{signal:lifetime.signal});
   window.addEventListener('pageshow',event=>{if(event.persisted)restoreView();},{signal:lifetime.signal});
-  disposeMap=()=>{saveView();lifetime.abort();resizeObserver.disconnect();};
+  disposeMap=()=>{saveView();hideTooltip();lifetime.abort();resizeObserver.disconnect();};
   function loaded(){if(ready)return;ready=true;loading.hidden=true;fit();restoreView();}
   image.addEventListener('load',loaded);
   image.addEventListener('error',()=>{loading.textContent='The map could not load. Please reload the page.';});
@@ -279,3 +355,4 @@
   }
   initMap();
 })();
+
