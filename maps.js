@@ -2,7 +2,7 @@
   let disposeMap;
   let pending = false;
   // One atlas index is shared by normal navigation and fullscreen transitions.
-  const locationsReady = fetch('map-locations.json?v=20261228-1')
+  const locationsReady = fetch('map-locations.json?v=20261228-2')
     .then(response => { if (!response.ok) throw new Error('Location index unavailable'); return response.json(); })
     .catch(() => null);
   async function transition(url, push = true) {
@@ -125,7 +125,7 @@
     const size = 34;
     Object.assign(target.style, {left:`${point ? location.x-size/2 : location.x}px`, top:`${point ? location.y-size/2 : location.y}px`, width:`${point ? size : location.width}px`, height:`${point ? size : location.height}px`});
     target.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch' && !pointers.size) showTooltip(target); });
-    target.addEventListener('pointerleave', () => { if (document.activeElement !== target && tooltipAnchor === target) hideTooltip(); });
+    target.addEventListener('pointerleave', event => { if (event.pointerType !== 'touch' && document.activeElement !== target && tooltipAnchor === target) hideTooltip(); });
     target.addEventListener('focus', () => {
       const cx = point ? location.x : location.x + location.width/2;
       const cy = point ? location.y : location.y + location.height/2;
@@ -265,7 +265,7 @@
   ['pointerup','pointercancel','lostpointercapture'].forEach(type => viewport.addEventListener(type,release));
   // Pointer activation is handled on release; ignore the duplicate native click.
   viewport.addEventListener('click',event=>{if(event.detail!==0){event.preventDefault();event.stopPropagation();}},true);
-  viewport.addEventListener('keydown', event => { if (event.key === 'Escape') { hideTooltip(); event.stopPropagation(); } });
+  viewport.addEventListener('keydown', event => { if (event.key === 'Escape' && tooltipAnchor) { hideTooltip(); event.stopPropagation(); } });
   viewport.addEventListener('keydown', event => {
     if (event.target !== viewport) return;
     const actions = {'+':()=>zoom(scale*1.3),'=':()=>zoom(scale*1.3),'-':()=>zoom(scale/1.3),'0':fit,ArrowLeft:()=>{x+=60;paint();},ArrowRight:()=>{x-=60;paint();},ArrowUp:()=>{y+=60;paint();},ArrowDown:()=>{y-=60;paint();}};

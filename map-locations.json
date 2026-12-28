@@ -760,6 +760,13 @@
       },
       {
         "code": "6",
+        "x": 2491,
+        "y": 651,
+        "label": "Food Terminals",
+        "description": "Food distribution facilities on the northern side of Port Bassham."
+      },
+      {
+        "code": "6",
         "x": 2562,
         "y": 812,
         "label": "Food Terminals",
