@@ -2,7 +2,7 @@
   let disposeMap;
   let pending = false;
   // One atlas index is shared by normal navigation and fullscreen transitions.
-  const locationsReady = fetch('map-locations.json?v=20261231-1')
+  const locationsReady = fetch('map-locations.json?v=20261231-2')
     .then(response => { if (!response.ok) throw new Error('Location index unavailable'); return response.json(); })
     .catch(() => null);
   async function transition(url, push = true) {

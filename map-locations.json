@@ -1,29 +1,29 @@
 {
   "destinations": {
-    "protectorate-map.html": "The Judges’ territory in Borca, including Justitian and the settlements of the Black Lung.",
+    "protectorate-map.html": "The Judges’ territory in West Borca and eastern Franka, including Justitian and the settlements of the Black Lung.",
     "lucatore-region-map.html": "The country around Lucatore, with routes to the city and its Anabaptist cloister.",
     "northwest-franka-map.html": "Northwestern Franka and the approaches to the coastal city of Brest.",
     "southern-franka-map.html": "Southern Franka, including Bayonne, Toulon, and the routes between them.",
     "road-to-ignatz-map.html": "The route through the Ignatz area, linking Ferropol and New Ignatz.",
-    "justitian-map.html": "The Righteous Fist: the Judges’ city in the Black Lung, with surface, underground, and faction views.",
-    "bassham-map.html": "The Western Frontier: a fortified settlement with the Citadel, Chapel Hill, and Port Bassham.",
-    "cathedral-city-map.html": "The Invincible: the Anabaptist city built around the Cathedral of Rebus.",
-    "cavernis-map.html": "The Black Gorge: a mining settlement surrounding an immense strip mine.",
-    "exalt-map.html": "The Fallen Empire: the ruined Heliogrid, Scepter, and Superstructure of Exalt.",
-    "ferropol-map.html": "Exalt’s Forgotten Glory: broken industrial districts, smelters, and the Iron Towers.",
-    "ignatz-map.html": "The Remodeled Backwater: New Ignatz and the abandoned remnants of the old settlement.",
-    "liqua-map.html": "City of the Water Lords: reservoirs, thermal baths, and districts arranged around its waterworks.",
-    "lucatore-map.html": "A walled settlement near the Anabaptist cloister, surrounded by farms and the Eden Route.",
-    "mobilis-map.html": "The Powerhouse: energy works and a Terminal Core linked by rail and power lines.",
-    "nullpellia-map.html": "The Iron Kingdom: industrial halls and temple ruins divided by an orbiter impact swath.",
-    "siege-map.html": "The Southern Hellgate: a fortified garrison at the edge of the Red Expanse.",
-    "spital-map.html": "The Last Bastion: the Spitalians’ Corpus and the adjoining settlement of the Appendix.",
-    "brest-map.html": "The coastal city around the Penfeld, with Unir, L’Arc, Godasse, and Parel’s Island.",
-    "bayonne-map.html": "A coastal settlement reached by the Scorched Path, with a Scrap Terminal and Surge Tank.",
-    "toulon-map.html": "The harbor city of Cour Argent, Ferrallies, Terres Putain, Port Lagagne, and Saint Chenil.",
-    "cloister-map.html": "The fortified Anabaptist cloister above Lucatore, with living quarters and oil mills.",
+    "justitian-map.html": "The Righteous Fist: the Judges’ city in the Black Lung and capital of the Protectorate.",
+    "bassham-map.html": "A fortified city on the far west of the Protectorate. Rapidly growing in population.",
+    "cathedral-city-map.html": "The Anabaptist city built around the Cathedral of Rebus. An independent city within the borders of the Protectorate.",
+    "cavernis-map.html": "A mining settlement surrounding an immense strip mine.",
+    "exalt-map.html": "A ruin of the capital of the fallen Empire of Exalt.",
+    "ferropol-map.html": "A nearly abandoned city that once served as the center of Exalt's industrial might.",
+    "ignatz-map.html": "A small village of the Judiciary built upon the ruin of an older city of the same name.",
+    "liqua-map.html": "City of the Water Lords, containing reservoirs, thermal baths, and districts arranged around its waterworks.",
+    "lucatore-map.html": "A walled settlement near the Anabaptist cloister, surrounded by farms and connected via the Eden Route.",
+    "mobilis-map.html": "This city is the primary source of power for Justitian and other cities in the Protectorate.",
+    "nullpellia-map.html": "The industrialized home of the Pneumancers following their rebellion against the Mechans.",
+    "siege-map.html": "A fortified garrison at the edge of the Protectorate.",
+    "spital-map.html": "A massive, fortified hospital and the center of the Spitalian Cult.",
+    "brest-map.html": "The cradle of Briton, home of King Oppolus and the Anabaptist Sublime, Vicarent.",
+    "bayonne-map.html": "A small Apocalyptic settlement built around the fortified remains of a Surge Tank.",
+    "toulon-map.html": "This large harbor city is the center of African culture in Europe.",
+    "cloister-map.html": "An Anabaptist fortress above Lucatore, with living quarters and Elysian Oil mills.",
     "parels-island-map.html": "The industrial island in Brest, with workshops, a dry dock, and a central junkyard.",
-    "hamzas-palace-map.html": "The walled palace in Toulon’s Cour Argent, with gardens, temples, and the Core Hall."
+    "hamzas-palace-map.html": "The walled palace in Toulon’s Cour Argent, with gardens and temples. Home of Hamza Abubakar III."
   },
   "maps": {
     "justitian": [
@@ -728,7 +728,7 @@
         "x": 1707,
         "y": 1797,
         "label": "Customs Office",
-        "description": "The customs post at the southern Quarantine Zone."
+        "description": "The customs post in the southern Quarantine Zone."
       },
       {
         "code": "2",
@@ -777,7 +777,7 @@
         "x": 2442,
         "y": 881,
         "label": "Food Terminals",
-        "description": "A second food terminal serving Port Bassham."
+        "description": "Food distribution facilities at Port Bassham."
       },
       {
         "code": "6",
@@ -921,56 +921,56 @@
         "x": 1273,
         "y": 1169,
         "label": "The Cathedral of Rebus",
-        "description": "The cathedral at the heart of the Root."
+        "description": "A massive cathedral honoring Rebus the Baptist."
       },
       {
         "code": "2",
         "x": 930,
         "y": 490,
         "label": "The Eight Chapels",
-        "description": "One of the city's eight mapped chapels."
+        "description": "A chapel enclosed in the northern wall of The Apple."
       },
       {
         "code": "2",
         "x": 1265,
         "y": 514,
         "label": "The Eight Chapels",
-        "description": "One of the city's eight mapped chapels."
+        "description": "The chapel in Agora"
       },
       {
         "code": "2",
         "x": 2160,
         "y": 447,
         "label": "The Eight Chapels",
-        "description": "The chapel in Old Cluster."
+        "description": "The chapel in Old Cloister."
       },
       {
         "code": "2",
         "x": 1889,
         "y": 822,
         "label": "The Eight Chapels",
-        "description": "The chapel beside Old Belltower."
+        "description": "The chapel near Old Belltower."
       },
       {
         "code": "2",
         "x": 602,
         "y": 1322,
         "label": "The Eight Chapels",
-        "description": "The chapel between the Apple and Serpent."
+        "description": "The chapel on the western end of Garden of Rebus."
       },
       {
         "code": "2",
         "x": 783,
         "y": 1408,
         "label": "The Eight Chapels",
-        "description": "A chapel on the eastern side of the Serpent."
+        "description": "One of a pair of chapels on the south side of the Garden of Rebus."
       },
       {
         "code": "2",
         "x": 924,
         "y": 1381,
         "label": "The Eight Chapels",
-        "description": "A chapel south of the Root."
+        "description": "One of a pair of chapels on the south side of the Garden of Rebus."
       },
       {
         "code": "2",
@@ -984,7 +984,7 @@
         "x": 1108,
         "y": 1075,
         "label": "The Octumvirate",
-        "description": "The complex on the western side of the Root."
+        "description": "The complex where the Eight Baptists convene."
       },
       {
         "code": "4",
@@ -1019,21 +1019,21 @@
         "x": 1399,
         "y": 955,
         "label": "Central Water Pumps",
-        "description": "Pumps beside the elevated water reservoirs."
+        "description": "Pumps beside the water reservoirs."
       },
       {
         "code": "9",
         "x": 942,
         "y": 1477,
         "label": "The Nursery",
-        "description": "The nursery in the eastern Serpent district."
+        "description": "The nursery in the central Apple district."
       },
       {
         "code": "10",
         "x": 1230,
         "y": 1807,
         "label": "Battle Room",
-        "description": "The named hall near the Trader District."
+        "description": "This hall lies between The Apple and Excelsior."
       },
       {
         "code": "11",
@@ -1047,14 +1047,14 @@
         "x": 1436,
         "y": 381,
         "label": "The Elysian Oil Mills",
-        "description": "The mills at the city's northern end."
+        "description": "One of the few places where the Elysian Oils are produced."
       },
       {
         "code": "13",
         "x": 532,
         "y": 1856,
         "label": "Walk of Shame",
-        "description": "The named route through the Trader District."
+        "description": "A route through the Trader District."
       },
       {
         "code": "14",
@@ -1075,7 +1075,7 @@
         "x": 1730,
         "y": 1412,
         "label": "Grain Hoists",
-        "description": "Another hoist beside the grain-handling works."
+        "description": "Hoisting equipment along the central riverbed."
       },
       {
         "code": "14",
@@ -1089,7 +1089,7 @@
         "x": 2217,
         "y": 820,
         "label": "The Vivatorium",
-        "description": "The complex in Old Belltower."
+        "description": "The complex near the Old Belltower."
       },
       {
         "code": "16",
@@ -1914,49 +1914,49 @@
         "x": 1675,
         "y": 2738,
         "label": "Scorched Path",
-        "description": "The southern route leading toward Bayonne."
+        "description": "Everyone crossing the rickety bridge is searched by the Apocalyptics."
       },
       {
         "code": "2",
         "x": 1903,
         "y": 2166,
         "label": "Palisade",
-        "description": "The defensive barrier across Bayonne's southern approach."
+        "description": "The defensive wall of sharpened wood poles and rusty barb wire, ten steps high."
       },
       {
         "code": "3",
         "x": 998,
         "y": 1705,
         "label": "Port Débris",
-        "description": "The harbor area between the settlement's waterfronts."
+        "description": "This semi-circular harbor operates only during the day."
       },
       {
         "code": "4",
         "x": 1581,
         "y": 1465,
         "label": "The Breaker Box",
-        "description": "The named complex in the center of the settlement."
+        "description": "An enclosed routing panel for the settlement's electricity."
       },
       {
         "code": "5",
         "x": 1544,
         "y": 1336,
         "label": "Scrap Terminal",
-        "description": "The scrap-handling site north of the Breaker Box."
+        "description": "A tarp-covered marketplace for quick bartering with a range of goods that makes no sense."
       },
       {
         "code": "6",
         "x": 1461,
         "y": 1944,
         "label": "The Swamp Thrush",
-        "description": "The named establishment near the southern waterfront."
+        "description": "Bayonne's only Inn with a single upstairs common room containing 50 straw mattresses."
       },
       {
         "code": "7",
         "x": 765,
         "y": 991,
         "label": "The Surge Tank",
-        "description": "The large complex on Bayonne's northwestern peninsula."
+        "description": "The six-story remains of the Surge Tank Mbogo, headquarters of the Rhône Flock."
       }
     ],
     "brest": [
@@ -1965,126 +1965,126 @@
         "x": 1483,
         "y": 871,
         "label": "Brotherhood Square",
-        "description": "The central square in Unir."
+        "description": "The religious and secular center of the city featuring a market and a bronze statue of Vicarent."
       },
       {
         "code": "2",
         "x": 1422,
         "y": 957,
-        "label": "Saint Vicarrent",
-        "description": "The named site just southwest of Brotherhood Square."
+        "label": "Saint Vicarent",
+        "description": "An unadorned chapel housing the remains of the Pheromancer King, Ganaress."
       },
       {
         "code": "3",
         "x": 1234,
         "y": 1132,
         "label": "The Whale Shrine",
-        "description": "The shrine on the southern side of Unir."
+        "description": "An ancient, circular, mud-reed building where fisherman bring the bones of their largest catches to dry."
       },
       {
         "code": "4",
         "x": 1093,
         "y": 710,
         "label": "Balsam House",
-        "description": "The house on Unir's northwestern side."
+        "description": "Brest's haven of recovery, where Ascetics and Britoni medicine women work hand in hand to heal the sick."
       },
       {
         "code": "5",
         "x": 1067,
         "y": 457,
         "label": "The Field of Victors",
-        "description": "The field beyond Unir's northern edge."
+        "description": "A cemetery for great warriors of the Anabaptist and Britoni alike."
       },
       {
         "code": "6",
         "x": 1536,
         "y": 1534,
         "label": "The Flask",
-        "description": "A named establishment in L'Arc."
+        "description": "The largest inn in Brest, featuring exquisite cuisine; is primary patrons are Anabaptists Orgiastics."
       },
       {
         "code": "7",
         "x": 1575,
         "y": 1628,
         "label": "The Tusk",
-        "description": "A named establishment near L'Arc's waterfront."
+        "description": "The oldest inn in Brest, primarily frequented by Britoni."
       },
       {
         "code": "8",
         "x": 1695,
         "y": 1420,
         "label": "The Empty Jug",
-        "description": "A named establishment in northern L'Arc."
+        "description": "More a community center than an inn, this barren dosshouse is a place of purification for Ascetics."
       },
       {
         "code": "9",
         "x": 1316,
         "y": 1646,
         "label": "The West Wind",
-        "description": "A named establishment at L'Arc's western end."
+        "description": "A mediocre bar serving a variety of patrons from Spitalians to Scrappers, known for its privacy."
       },
       {
         "code": "10",
         "x": 1952,
         "y": 1612,
         "label": "The Furriers",
-        "description": "The fur-working site beside the harbor."
+        "description": "An open manufactory with dozens of workstations churning out all manner of goods."
       },
       {
         "code": "11",
         "x": 1909,
         "y": 1259,
         "label": "The Compound",
-        "description": "The fortified complex on Unir's southeastern edge."
+        "description": "Nearly 300 specimens of rare hunting dogs occupy this large kennel, with sufficient room to roam."
       },
       {
         "code": "12",
         "x": 1791,
         "y": 1575,
         "label": "Dance Hall",
-        "description": "The hall near L'Arc's eastern waterfront."
+        "description": "The youth of Briton gather here for music, dancing, and not uncommon fistfights."
       },
       {
         "code": "13",
         "x": 902,
         "y": 980,
         "label": "Miller's Lane",
-        "description": "A lane beside the Penfeld."
+        "description": "A line of mills along the waterway with each specializing in flour, metal, woven fabric, etc."
       },
       {
         "code": "14",
         "x": 1004,
         "y": 1744,
         "label": "Oppolus' Castle",
-        "description": "The castle overlooking the harbor from Godasse."
+        "description": "This steadfast castle over a thousand years old is home to Oppolus, King of the Britoni."
       },
       {
         "code": "15",
         "x": 794,
         "y": 2007,
         "label": "The Fish Market",
-        "description": "The market beside Godasse's southern docks."
+        "description": "A massive slaughtering operation and open air seafood market."
       },
       {
         "code": "16",
         "x": 716,
         "y": 1916,
         "label": "Whale Oil Refinery",
-        "description": "The whale-oil works on the southern side of Godasse."
+        "description": "A manufactory for producing whale oil and ambergris."
       },
       {
         "code": "17",
         "x": 481,
         "y": 2195,
         "label": "Flood Chapel",
-        "description": "The chapel on the southern coastal road."
+        "description": "Large wooden crosses stand at the end of these stone bridges into the Atlantic and are completely surrounded when the tide comes in."
       },
       {
         "code": "18",
         "x": 636,
         "y": 694,
         "label": "Parel's Island",
-        "description": "The industrial island in the Penfeld; open its detailed map from the city.",
+        "description": "This small island in the Penfeld houses the workshop of the Salt Wolf Parel and his gaggle of Mice.",
         "href": "parels-island-map.html"
       },
       {
@@ -2092,7 +2092,7 @@
         "x": 106,
         "y": 918,
         "label": "The Charcoal Kilns",
-        "description": "The charcoal works outside the western city."
+        "description": "The charcoal works are located outside the city in a field 400 paces wide and tended by a sleepless collier named Martell."
       }
     ],
     "parels-island": [
